@@ -22,6 +22,10 @@ ArchitecturesInstallIn64BitMode=x64os
 MinVersion=10.0.19041
 WizardStyle=modern dynamic
 SetupIconFile=..\assets\icon\4MagicKeysPlus.ico
+WizardImageFile=images\wizard-100.png,images\wizard-125.png,images\wizard-150.png,images\wizard-200.png,images\wizard-250.png
+WizardImageFileDynamicDark=images\wizard-dark-100.png,images\wizard-dark-125.png,images\wizard-dark-150.png,images\wizard-dark-200.png,images\wizard-dark-250.png
+WizardSmallImageFile=images\wizard-small-100.png,images\wizard-small-125.png,images\wizard-small-150.png,images\wizard-small-200.png,images\wizard-small-250.png
+WizardSmallImageFileDynamicDark=images\wizard-small-dark-100.png,images\wizard-small-dark-125.png,images\wizard-small-dark-150.png,images\wizard-small-dark-200.png,images\wizard-small-dark-250.png
 UninstallDisplayIcon={app}\4MagicKeysPlus.exe
 UninstallDisplayName=4MagicKeys+
 OutputBaseFilename=4MagicKeysPlus-{#AppVersion}-setup
@@ -290,8 +294,26 @@ begin
   AddLink(TestSigningPage.Surface, TestSigningMicrosoftUrl, CustomMessage('TestSigningMicrosoftLink'), Link.Top + Link.Height + ScaleY(6));
 end;
 
+{ The width/height of images\wizard-small-*.png (the logo with the text on the right) in thousandths. }
+const
+  HeaderLogoAspect = 1936;
+
+procedure WidenHeaderLogo;
+var
+  Logo: TBitmapImage;
+  Right: Integer;
+begin
+  Logo := WizardForm.WizardSmallBitmapImage;
+  Right := Logo.Left + Logo.Width - ScaleX(6);
+  Logo.Width := Logo.Height * HeaderLogoAspect div 1000;
+  Logo.Left := Right - Logo.Width;
+  WizardForm.PageNameLabel.Width := Logo.Left - WizardForm.PageNameLabel.Left - ScaleX(8);
+  WizardForm.PageDescriptionLabel.Width := Logo.Left - WizardForm.PageDescriptionLabel.Left - ScaleX(8);
+end;
+
 procedure InitializeWizard;
 begin
+  WidenHeaderLogo;
   CreateTestSigningPage;
 end;
 

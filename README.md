@@ -1,4 +1,7 @@
-<img src="assets/icon/icon.svg" alt="4MagicKeys+ icon" width="96" align="right">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icon/logo-dark.svg">
+  <img src="assets/icon/logo.svg" alt="4MagicKeys+ logo" height="96" align="right">
+</picture>
 
 # 4MagicKeys+
 
