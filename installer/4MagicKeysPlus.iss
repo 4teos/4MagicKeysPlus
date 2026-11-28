@@ -33,6 +33,11 @@ UsedUserAreasWarning=no
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
+Name: "german"; MessagesFile: "compiler:Languages\German.isl"
+Name: "french"; MessagesFile: "compiler:Languages\French.isl"
+Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"
+Name: "italian"; MessagesFile: "compiler:Languages\Italian.isl"
+Name: "ukrainian"; MessagesFile: "compiler:Languages\Ukrainian.isl"
 
 [CustomMessages]
 english.TestSigningCaption=Test-signing mode
@@ -73,6 +78,101 @@ russian.UninstallTestSigning=Выключить тестовый режим по
 russian.UninstallAllUsers=Удалить настройки у всех пользователей Windows
 russian.RemovingDriver=Удаление драйвера...
 russian.UninstallFailed=Часть 4MagicKeys+ удалить не удалось. Подробности в файле %1.
+german.TestSigningCaption=Testsignaturmodus
+german.TestSigningDescription=Der Treiber benötigt den Testsignaturmodus von Windows (TESTSIGNING)
+german.TestSigningWhy=Der 4MagicKeys+-Treiber ist nicht von Microsoft signiert: Setup signiert ihn mit einem Zertifikat, das es während der Installation auf diesem Computer erstellt. Einen solchen Treiber lädt Windows nur im Testsignaturmodus, und dieser Modus ist derzeit ausgeschaltet.
+german.TestSigningWillTurnOn=Setup schaltet den Testsignaturmodus ein. Der Treiber funktioniert nach einem Neustart, bis dahin reagiert die Tastatur möglicherweise nicht.%n%nIm Testsignaturmodus lädt Windows jeden mit einem Testzertifikat signierten Treiber, daher ist der Computer weniger geschützt. Sie verwenden 4MagicKeys+ auf eigenes Risiko.
+german.TestSigningSecureBoot=Secure Boot ist eingeschaltet, und solange es aktiv ist, erlaubt Windows den Testsignaturmodus nicht. Schalten Sie Secure Boot in den UEFI-(BIOS-)Einstellungen des Computers aus und starten Sie Setup erneut.
+german.TestSigningLink=Was der Testsignaturmodus ist und wie man ihn ausschaltet
+german.TestSigningMicrosoftLink=Testsignaturmodus in der Microsoft-Dokumentation
+german.SecureBootBlocks=Secure Boot ist eingeschaltet, daher kann Windows den Testsignaturmodus, den der 4MagicKeys+-Treiber benötigt, nicht einschalten. Schalten Sie Secure Boot in den UEFI-(BIOS-)Einstellungen aus und starten Sie Setup erneut.
+german.AutostartTask=Den 4MagicKeys+-Agent mit Windows starten
+german.StartAgent=Agent starten
+german.OpenApp=4MagicKeys+ öffnen
+german.InstallingDriver=Treiber wird signiert und installiert...
+german.InstallFailed=Der Treiber oder die Standardeinstellungen konnten nicht installiert werden. Details stehen in %1.
+german.UninstallCaption=4MagicKeys+ deinstallieren
+german.UninstallText=4MagicKeys+ wird zusammen mit seinem Treiber, dem Signaturzertifikat und den Einstellungen aller Tastaturen entfernt.
+german.UninstallTestSigning=Testsignaturmodus ausschalten (TESTSIGNING)
+german.UninstallAllUsers=Einstellungen aller Windows-Benutzer entfernen
+german.RemovingDriver=Treiber wird entfernt...
+german.UninstallFailed=Einige Teile von 4MagicKeys+ konnten nicht entfernt werden. Details stehen in %1.
+french.TestSigningCaption=Mode de signature de test
+french.TestSigningDescription=Le pilote a besoin du mode de signature de test de Windows (TESTSIGNING)
+french.TestSigningWhy=Le pilote 4MagicKeys+ n'est pas signé par Microsoft : le programme d'installation le signe avec un certificat qu'il crée sur cet ordinateur pendant l'installation. Windows ne charge un tel pilote qu'en mode de signature de test, et ce mode est actuellement désactivé.
+french.TestSigningWillTurnOn=Le programme d'installation va activer le mode de signature de test. Le pilote fonctionnera après un redémarrage ; d'ici là, le clavier risque de ne pas répondre.%n%nEn mode de signature de test, Windows charge tout pilote signé avec un certificat de test, l'ordinateur est donc moins protégé. Vous utilisez 4MagicKeys+ à vos propres risques.
+french.TestSigningSecureBoot=Le démarrage sécurisé (Secure Boot) est activé, et Windows n'autorise pas le mode de signature de test tant qu'il l'est. Désactivez Secure Boot dans les paramètres UEFI (BIOS) de l'ordinateur, puis relancez l'installation.
+french.TestSigningLink=Qu'est-ce que le mode de signature de test et comment le désactiver
+french.TestSigningMicrosoftLink=Le mode de signature de test dans la documentation Microsoft
+french.SecureBootBlocks=Le démarrage sécurisé (Secure Boot) est activé, Windows ne peut donc pas activer le mode de signature de test dont le pilote 4MagicKeys+ a besoin. Désactivez Secure Boot dans les paramètres UEFI (BIOS) et relancez l'installation.
+french.AutostartTask=Lancer l'agent 4MagicKeys+ avec Windows
+french.StartAgent=Lancer l'agent
+french.OpenApp=Ouvrir 4MagicKeys+
+french.InstallingDriver=Signature et installation du pilote...
+french.InstallFailed=Le pilote ou les réglages par défaut n'ont pas pu être installés. Les détails se trouvent dans %1.
+french.UninstallCaption=Désinstaller 4MagicKeys+
+french.UninstallText=4MagicKeys+ sera supprimé avec son pilote, le certificat de signature et les réglages de tous les claviers.
+french.UninstallTestSigning=Désactiver la signature de test (TESTSIGNING)
+french.UninstallAllUsers=Supprimer les réglages de tous les utilisateurs
+french.RemovingDriver=Suppression du pilote...
+french.UninstallFailed=Certaines parties de 4MagicKeys+ n'ont pas pu être supprimées. Les détails se trouvent dans %1.
+spanish.TestSigningCaption=Modo de firma de prueba
+spanish.TestSigningDescription=El controlador necesita el modo de firma de prueba de Windows (TESTSIGNING)
+spanish.TestSigningWhy=El controlador de 4MagicKeys+ no está firmado por Microsoft: el programa de instalación lo firma con un certificado que crea en este equipo durante la instalación. Windows solo carga un controlador así en el modo de firma de prueba, y ese modo ahora está desactivado.
+spanish.TestSigningWillTurnOn=El programa de instalación activará el modo de firma de prueba. El controlador empezará a funcionar después de reiniciar; hasta entonces, es posible que el teclado no responda.%n%nEn el modo de firma de prueba, Windows carga cualquier controlador firmado con un certificado de prueba, por lo que el equipo está menos protegido. Usted usa 4MagicKeys+ bajo su propia responsabilidad.
+spanish.TestSigningSecureBoot=El arranque seguro (Secure Boot) está activado, y mientras lo esté, Windows no permite el modo de firma de prueba. Desactive Secure Boot en la configuración UEFI (BIOS) del equipo y vuelva a iniciar la instalación.
+spanish.TestSigningLink=Qué es el modo de firma de prueba y cómo desactivarlo
+spanish.TestSigningMicrosoftLink=El modo de firma de prueba en la documentación de Microsoft
+spanish.SecureBootBlocks=El arranque seguro (Secure Boot) está activado, por lo que Windows no puede activar el modo de firma de prueba que necesita el controlador de 4MagicKeys+. Desactive Secure Boot en la configuración UEFI (BIOS) y vuelva a iniciar la instalación.
+spanish.AutostartTask=Iniciar el agente de 4MagicKeys+ con Windows
+spanish.StartAgent=Iniciar el agente
+spanish.OpenApp=Abrir 4MagicKeys+
+spanish.InstallingDriver=Firmando e instalando el controlador...
+spanish.InstallFailed=No se pudo instalar el controlador o la configuración predeterminada. Los detalles están en %1.
+spanish.UninstallCaption=Desinstalar 4MagicKeys+
+spanish.UninstallText=4MagicKeys+ se eliminará junto con su controlador, el certificado de firma y la configuración de todos los teclados.
+spanish.UninstallTestSigning=Desactivar la firma de prueba (TESTSIGNING)
+spanish.UninstallAllUsers=Eliminar la configuración de todos los usuarios
+spanish.RemovingDriver=Eliminando el controlador...
+spanish.UninstallFailed=No se pudieron eliminar algunas partes de 4MagicKeys+. Los detalles están en %1.
+italian.TestSigningCaption=Modalità di firma di test
+italian.TestSigningDescription=Il driver richiede la modalità di firma di test di Windows (TESTSIGNING)
+italian.TestSigningWhy=Il driver di 4MagicKeys+ non è firmato da Microsoft: il programma di installazione lo firma con un certificato che crea su questo computer durante l'installazione. Windows carica un driver del genere solo in modalità di firma di test, e questa modalità ora è disattivata.
+italian.TestSigningWillTurnOn=Il programma di installazione attiverà la modalità di firma di test. Il driver funzionerà dopo un riavvio; fino ad allora la tastiera potrebbe non rispondere.%n%nIn modalità di firma di test Windows carica qualsiasi driver firmato con un certificato di test, quindi il computer è meno protetto. Usi 4MagicKeys+ a tuo rischio.
+italian.TestSigningSecureBoot=L'avvio protetto (Secure Boot) è attivo e, finché lo è, Windows non consente la modalità di firma di test. Disattiva Secure Boot nelle impostazioni UEFI (BIOS) del computer e avvia di nuovo l'installazione.
+italian.TestSigningLink=Cos'è la modalità di firma di test e come disattivarla
+italian.TestSigningMicrosoftLink=La modalità di firma di test nella documentazione Microsoft
+italian.SecureBootBlocks=L'avvio protetto (Secure Boot) è attivo, quindi Windows non può attivare la modalità di firma di test necessaria al driver di 4MagicKeys+. Disattiva Secure Boot nelle impostazioni UEFI (BIOS) e avvia di nuovo l'installazione.
+italian.AutostartTask=Avvia l'agente di 4MagicKeys+ con Windows
+italian.StartAgent=Avvia l'agente
+italian.OpenApp=Apri 4MagicKeys+
+italian.InstallingDriver=Firma e installazione del driver...
+italian.InstallFailed=Impossibile installare il driver o le impostazioni predefinite. I dettagli sono in %1.
+italian.UninstallCaption=Disinstalla 4MagicKeys+
+italian.UninstallText=4MagicKeys+ verrà rimosso insieme al driver, al certificato di firma e alle impostazioni di tutte le tastiere.
+italian.UninstallTestSigning=Disattiva la firma di test (TESTSIGNING)
+italian.UninstallAllUsers=Rimuovi le impostazioni di tutti gli utenti
+italian.RemovingDriver=Rimozione del driver...
+italian.UninstallFailed=Alcune parti di 4MagicKeys+ non sono state rimosse. I dettagli sono in %1.
+ukrainian.TestSigningCaption=Тестовий режим підпису
+ukrainian.TestSigningDescription=Драйверу потрібен тестовий режим підпису Windows (TESTSIGNING)
+ukrainian.TestSigningWhy=Драйвер 4MagicKeys+ не підписаний Microsoft: програма встановлення підписує його сертифікатом, який вона створює на цьому комп’ютері під час встановлення. Такий драйвер Windows завантажує лише в тестовому режимі підпису, а зараз цей режим вимкнено.
+ukrainian.TestSigningWillTurnOn=Програма встановлення увімкне тестовий режим. Драйвер запрацює після перезавантаження, до нього клавіатура може не відповідати.%n%nУ тестовому режимі Windows завантажує будь-який драйвер, підписаний тестовим сертифікатом, тому комп’ютер захищений слабше. Ви використовуєте 4MagicKeys+ на власний ризик.
+ukrainian.TestSigningSecureBoot=Увімкнено безпечне завантаження (Secure Boot), а з ним Windows не дозволяє тестовий режим. Вимкніть Secure Boot у налаштуваннях UEFI (BIOS) комп’ютера й запустіть встановлення знову.
+ukrainian.TestSigningLink=Що таке тестовий режим підпису і як його вимкнути
+ukrainian.TestSigningMicrosoftLink=Тестовий режим підпису в документації Microsoft
+ukrainian.SecureBootBlocks=Увімкнено безпечне завантаження (Secure Boot), тому Windows не може увімкнути тестовий режим підпису, потрібний драйверу 4MagicKeys+. Вимкніть Secure Boot у налаштуваннях UEFI (BIOS) і запустіть встановлення знову.
+ukrainian.AutostartTask=Запускати агент 4MagicKeys+ разом із Windows
+ukrainian.StartAgent=Запустити агент
+ukrainian.OpenApp=Відкрити 4MagicKeys+
+ukrainian.InstallingDriver=Підпис і встановлення драйвера...
+ukrainian.InstallFailed=Не вдалося встановити драйвер або налаштування за замовчуванням. Подробиці у файлі %1.
+ukrainian.UninstallCaption=Видалення 4MagicKeys+
+ukrainian.UninstallText=4MagicKeys+ буде видалено разом із драйвером, сертифікатом підпису й налаштуваннями всіх клавіатур.
+ukrainian.UninstallTestSigning=Вимкнути тестовий режим підпису (TESTSIGNING)
+ukrainian.UninstallAllUsers=Видалити налаштування всіх користувачів Windows
+ukrainian.RemovingDriver=Видалення драйвера...
+ukrainian.UninstallFailed=Частину 4MagicKeys+ видалити не вдалося. Подробиці у файлі %1.
 
 [Tasks]
 Name: "autostart"; Description: "{cm:AutostartTask}"

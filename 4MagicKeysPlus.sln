@@ -13,6 +13,13 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		README.md = README.md
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "installer", "installer", "{6F1C2B7E-4D8A-4E3B-9C55-2A7D90B1E4F3}"
+	ProjectSection(SolutionItems) = preProject
+		installer\4MagicKeysPlus.iss = installer\4MagicKeysPlus.iss
+		installer\install.ps1 = installer\install.ps1
+		installer\uninstall.ps1 = installer\uninstall.ps1
+	EndProjectSection
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4MagicKeysPlusAgent", "4MagicKeysPlusAgent\4MagicKeysPlusAgent.csproj", "{B0C5318F-C9CD-4EA0-BBA9-811F7D565414}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4MagicKeysPlusAgentTests", "4MagicKeysPlusAgentTests\4MagicKeysPlusAgentTests.csproj", "{2DF401BA-7FE9-426D-B9BC-C5438D44F466}"

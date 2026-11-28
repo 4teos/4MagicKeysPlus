@@ -24,7 +24,7 @@ Invoke-Native { & $msbuild "$root\4MagicKeysPlusDriver\4MagicKeysPlusDriver.vcxp
 Copy-Item "$driverOut\4MagicKeysPlusDriver\*" "$output\driver"
 
 foreach ($project in '4MagicKeysPlus', '4MagicKeysPlusAgent') {
-    Invoke-Native { dotnet publish "$root\$project" -c Release -r win-x64 --self-contained -o "$output\app" --nologo -v:m "-p:OutputPath=$work\build\" -p:MkpSignAgent=false -p:SatelliteResourceLanguages=en%3Bru }
+    Invoke-Native { dotnet publish "$root\$project" -c Release -r win-x64 --self-contained -o "$output\app" --nologo -v:m "-p:OutputPath=$work\build\" -p:MkpSignAgent=false -p:SatelliteResourceLanguages=en%3Bru%3Bde%3Bfr%3Bes%3Bit%3Buk%3Bsr }
 }
 Remove-Item "$output\app\*.pdb"
 
