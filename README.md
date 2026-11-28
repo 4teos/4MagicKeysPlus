@@ -38,7 +38,7 @@ How it all works is in the [wiki](https://github.com/4teos/4MagicKeysPlus/wiki).
 
 ## Requirements
 
-Windows 11 24H2 or newer, x64. Installing the driver and starting the configuration app need administrator rights.
+Windows 10 version 2004 (20H1) or newer, x64; tested on Windows 11. Installing the driver and starting the configuration app need administrator rights.
 
 ## Installation
 
