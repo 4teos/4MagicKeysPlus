@@ -132,7 +132,7 @@ Invoke-Step 'Remove the driver packages' { Remove-DriverPackages }
 Invoke-Step 'Remove the driver service and the keyboard settings' { Remove-DriverService }
 Invoke-Step 'Remove the driver file' { Remove-DriverFile }
 Invoke-Step 'Remove the signing certificate' {
-    Get-ChildItem Cert:\LocalMachine\Root, Cert:\LocalMachine\TrustedPublisher | Where-Object Subject -eq $certificateSubject | Remove-Item
+    Get-ChildItem Cert:\LocalMachine\Root, Cert:\LocalMachine\TrustedPublisher, Cert:\LocalMachine\CA | Where-Object Subject -eq $certificateSubject | Remove-Item
 }
 Invoke-Step 'Remove the signing key' { Remove-Item $keyFolder -Recurse -Force -ErrorAction Ignore }
 Invoke-Step 'Remove the data of this user' { Remove-UserData 'HKCU:' $env:LOCALAPPDATA }
