@@ -4,226 +4,36 @@
         <DrawingImage.Drawing>
             <DrawingGroup>
                 <GeometryDrawing Brush="Transparent" Geometry="M0,0 H512 V512 H0 Z"/>
-                <GeometryDrawing Geometry="F1 M6.96,236.01 L5.97,237.64 L55.32,168.66 L56.07,167.44 Z" Brush="#C1C3C7">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#C1C3C7" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M5.97,237.64 L5.35,239.29 L54.86,169.90 L55.32,168.66 Z" Brush="#C6C9CD">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#C6C9CD" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M5.35,239.29 L5.12,240.96 L54.69,171.16 L54.86,169.90 Z" Brush="#CCCED3">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#CCCED3" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M5.12,240.96 L5.28,242.64 L54.81,172.41 L54.69,171.16 Z" Brush="#D0D3D7">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#D0D3D7" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M5.28,242.64 L5.83,244.30 L55.22,173.66 L54.81,172.41 Z" Brush="#D5D7DC">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#D5D7DC" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M5.83,244.30 L6.76,245.93 L55.91,174.88 L55.22,173.66 Z" Brush="#D8DBDF">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#D8DBDF" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M6.76,245.93 L8.06,247.51 L56.89,176.07 L55.91,174.88 Z" Brush="#DBDEE3">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#DBDEE3" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M8.06,247.51 L129.19,374.21 L155.31,279.01 L56.89,176.07 Z" Brush="#DCDFE4">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#DCDFE4" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M506.17,313.44 L505.24,311.81 L456.09,229.01 L456.78,230.23 Z" Brush="#7A7C7E">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#7A7C7E" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M506.72,315.10 L506.17,313.44 L456.78,230.23 L457.19,231.48 Z" Brush="#7A7C7E">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#7A7C7E" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M506.88,316.77 L506.72,315.10 L457.19,231.48 L457.31,232.73 Z" Brush="#7A7C7E">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#7A7C7E" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M506.65,318.45 L506.88,316.77 L457.31,232.73 L457.14,233.99 Z" Brush="#7A7C7E">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#7A7C7E" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M506.03,320.10 L506.65,318.45 L457.14,233.99 L456.68,235.23 Z" Brush="#818285">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#818285" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M505.04,321.73 L506.03,320.10 L456.68,235.23 L455.93,236.45 Z" Brush="#87898C">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#87898C" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M503.67,323.30 L505.04,321.73 L455.93,236.45 L454.91,237.63 Z" Brush="#8E9093">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#8E9093" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M501.94,324.81 L503.67,323.30 L454.91,237.63 L453.61,238.76 Z" Brush="#949699">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#949699" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M499.87,326.24 L501.94,324.81 L453.61,238.76 L452.06,239.83 Z" Brush="#9B9DA0">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#9B9DA0" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M497.48,327.58 L499.87,326.24 L452.06,239.83 L450.27,240.83 Z" Brush="#A1A3A6">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#A1A3A6" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M494.79,328.81 L497.48,327.58 L450.27,240.83 L448.25,241.76 Z" Brush="#A7A9AD">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#A7A9AD" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M491.83,329.92 L494.79,328.81 L448.25,241.76 L446.03,242.59 Z" Brush="#ADAFB3">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#ADAFB3" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M488.62,330.91 L491.83,329.92 L446.03,242.59 L443.62,243.33 Z" Brush="#B3B5B9">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#B3B5B9" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M485.20,331.76 L488.62,330.91 L443.62,243.33 L441.06,243.97 Z" Brush="#B8BABE">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#B8BABE" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M481.60,332.46 L485.20,331.76 L441.06,243.97 L438.36,244.50 Z" Brush="#BDBFC3">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#BDBFC3" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M181.80,383.65 L481.60,332.46 L438.36,244.50 L194.77,286.09 Z" Brush="#BFC2C6">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#BFC2C6" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M129.19,374.21 L130.85,375.74 L156.56,280.15 L155.31,279.01 Z" Brush="#DEE1E6">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#DEE1E6" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M130.85,375.74 L132.86,377.18 L158.06,281.24 L156.56,280.15 Z" Brush="#E2E5EA">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E2E5EA" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M132.86,377.18 L135.20,378.54 L159.81,282.25 L158.06,281.24 Z" Brush="#E5E8ED">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E5E8ED" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M135.20,378.54 L137.84,379.79 L161.79,283.19 L159.81,282.25 Z" Brush="#E7EAEF">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E7EAEF" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M137.84,379.79 L140.75,380.92 L163.98,284.04 L161.79,283.19 Z" Brush="#E8EBF0">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E8EBF0" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M140.75,380.92 L143.92,381.93 L166.35,284.80 L163.98,284.04 Z" Brush="#E8EBF0">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E8EBF0" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M143.92,381.93 L147.30,382.81 L168.89,285.46 L166.35,284.80 Z" Brush="#E8EBF0">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E8EBF0" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M147.30,382.81 L150.87,383.54 L171.57,286.00 L168.89,285.46 Z" Brush="#E7EAEF">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E7EAEF" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M150.87,383.54 L154.59,384.12 L174.36,286.44 L171.57,286.00 Z" Brush="#E5E8ED">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E5E8ED" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M178.06,384.20 L181.80,383.65 L194.77,286.09 L191.96,286.50 Z" Brush="#C3C6CA">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#C3C6CA" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M154.59,384.12 L158.43,384.54 L177.24,286.75 L174.36,286.44 Z" Brush="#E2E5EA">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#E2E5EA" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M174.20,384.60 L178.06,384.20 L191.96,286.50 L189.07,286.80 Z" Brush="#CACDD1">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#CACDD1" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M158.43,384.54 L162.35,384.80 L180.18,286.95 L177.24,286.75 Z" Brush="#DFE2E7">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#DFE2E7" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M170.27,384.83 L174.20,384.60 L189.07,286.80 L186.12,286.97 Z" Brush="#D1D3D8">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#D1D3D8" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M162.35,384.80 L166.31,384.90 L183.15,287.02 L180.18,286.95 Z" Brush="#DBDEE2">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#DBDEE2" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M166.31,384.90 L170.27,384.83 L186.12,286.97 L183.15,287.02 Z" Brush="#D6D9DD">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#D6D9DD" Thickness="2.4" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M382.81,183.52 L381.15,182.00 L379.14,180.56 L376.80,179.20 L374.16,177.95 L371.25,176.81 L368.08,175.80 L364.70,174.93 L361.13,174.20 L357.41,173.62 L353.57,173.20 L349.65,172.94 L345.69,172.84 L341.73,172.91 L337.80,173.14 L333.94,173.53 L330.20,174.09 L30.40,225.28 L26.80,225.98 L23.38,226.83 L20.17,227.82 L17.21,228.93 L14.52,230.16 L12.13,231.50 L10.06,232.93 L8.33,234.44 L6.96,236.01 L5.97,237.64 L5.35,239.29 L5.12,240.96 L5.28,242.64 L5.83,244.30 L6.76,245.93 L8.06,247.51 L129.19,374.21 L130.85,375.74 L132.86,377.18 L135.20,378.54 L137.84,379.79 L140.75,380.92 L143.92,381.93 L147.30,382.81 L150.87,383.54 L154.59,384.12 L158.43,384.54 L162.35,384.80 L166.31,384.90 L170.27,384.83 L174.20,384.60 L178.06,384.20 L181.80,383.65 L481.60,332.46 L485.20,331.76 L488.62,330.91 L491.83,329.92 L494.79,328.81 L497.48,327.58 L499.87,326.24 L501.94,324.81 L503.67,323.30 L505.04,321.73 L506.03,320.10 L506.65,318.45 L506.88,316.77 L506.72,315.10 L506.17,313.44 L505.24,311.81 L503.94,310.23 Z">
-                    <GeometryDrawing.Pen>
-                        <Pen Brush="#8E96A3" Thickness="12" LineJoin="Round"/>
-                    </GeometryDrawing.Pen>
-                </GeometryDrawing>
-                <GeometryDrawing Geometry="F1 M356.69,124.88 L355.44,123.73 L353.94,122.65 L352.19,121.63 L350.21,120.70 L348.02,119.84 L345.65,119.09 L343.11,118.43 L340.43,117.88 L337.64,117.45 L334.76,117.13 L331.82,116.94 L328.85,116.86 L325.88,116.92 L322.93,117.09 L320.04,117.38 L317.23,117.80 L73.64,159.39 L70.94,159.92 L68.38,160.55 L65.97,161.29 L63.75,162.13 L61.73,163.05 L59.94,164.06 L58.39,165.13 L57.09,166.26 L56.07,167.44 L55.32,168.66 L54.86,169.90 L54.69,171.16 L54.81,172.41 L55.22,173.66 L55.91,174.88 L56.89,176.07 L155.31,279.01 L156.56,280.15 L158.06,281.24 L159.81,282.25 L161.79,283.19 L163.98,284.04 L166.35,284.80 L168.89,285.46 L171.57,286.00 L174.36,286.44 L177.24,286.75 L180.18,286.95 L183.15,287.02 L186.12,286.97 L189.07,286.80 L191.96,286.50 L194.77,286.09 L438.36,244.50 L441.06,243.97 L443.62,243.33 L446.03,242.59 L448.25,241.76 L450.27,240.83 L452.06,239.83 L453.61,238.76 L454.91,237.63 L455.93,236.45 L456.68,235.23 L457.14,233.99 L457.31,232.73 L457.19,231.48 L456.78,230.23 L456.09,229.01 L455.11,227.82 Z">
+                <GeometryDrawing Geometry="F1 M102,40 H410 A66,66 0 0 1 476,106 V414 A66,66 0 0 1 410,480 H102 A66,66 0 0 1 36,414 V106 A66,66 0 0 1 102,40 Z">
                     <GeometryDrawing.Brush>
-                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
-                            <GradientStop Offset="0" Color="#FFFFFF"/>
-                            <GradientStop Offset="1" Color="#E9ECF1"/>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                            <GradientStop Offset="0.6" Color="#DCE1E8"/>
+                            <GradientStop Offset="1" Color="#C2C9D3"/>
                         </LinearGradientBrush>
                     </GeometryDrawing.Brush>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="F1 M102,40 H410 A66,66 0 0 1 476,106 V384 A66,66 0 0 1 410,450 H102 A66,66 0 0 1 36,384 V106 A66,66 0 0 1 102,40 Z">
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                            <GradientStop Offset="0" Color="#FFFFFF"/>
+                            <GradientStop Offset="1" Color="#EDF0F4"/>
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                </GeometryDrawing>
+                <GeometryDrawing Geometry="F1 M102.0,41.0 H410.0 A65.0,65.0 0 0 1 475.0,106.0 V414.0 A65.0,65.0 0 0 1 410.0,479.0 H102.0 A65.0,65.0 0 0 1 37.0,414.0 V106.0 A65.0,65.0 0 0 1 102.0,41.0 Z">
                     <GeometryDrawing.Pen>
-                        <Pen Brush="#A3AAB5" Thickness="8" LineJoin="Round"/>
+                        <Pen Brush="#BCC3CD" Thickness="2.0"/>
                     </GeometryDrawing.Pen>
                 </GeometryDrawing>
-                <DrawingGroup Transform="2.9980,-0.5119,1.2113,1.2670,45.5365,164.1883">
-                    <GeometryDrawing Geometry="F1 M52.62822823192453 58.140718706655456V68.70207828425607H12.319145311502268L11.749130258641511 60.42774927416764L34.17037308073907 16.999999999999986H44.22783663611582L33.97886946446627 36.326705551444434L24.16331718076213 58.140718706655456ZM47.004809422775764 16.999999999999986V83.0H34.26865320420725V16.999999999999986Z" Brush="#1E2228"/>
-                    <GeometryDrawing Geometry="F1 M88.25086974135849 31.70289058786406V41.540986101054585H56.628228231924524V31.70289058786406ZM77.5233105862907 16.999999999999986V56.999999999999986H67.52013236399712V16.999999999999986Z" Brush="#2F7BF6"/>
-                </DrawingGroup>
+                <GeometryDrawing Geometry="F0 M133.36,329.14 L133.28,329.81 L133.26,330.50 L133.30,331.18 L133.42,331.85 L133.59,332.51 L133.83,333.15 L134.13,333.76 L134.49,334.34 L134.90,334.89 L135.37,335.39 L135.88,335.84 L136.43,336.24 L137.02,336.59 L137.63,336.88 L138.28,337.10 L138.94,337.27 L139.62,337.37 L140.30,337.40 L196.20,337.40 L196.90,337.37 L197.59,337.26 L198.27,337.09 L198.93,336.85 L199.56,336.54 L200.16,336.18 L200.72,335.75 L201.24,335.28 L201.70,334.75 L202.11,334.18 L202.46,333.57 L202.75,332.93 L202.97,332.27 L203.13,331.58 L208.41,301.66 L208.49,300.99 L208.51,300.30 L208.46,299.62 L208.35,298.95 L208.18,298.29 L207.94,297.65 L207.64,297.04 L207.28,296.46 L206.87,295.91 L206.40,295.41 L205.89,294.96 L205.34,294.56 L204.75,294.21 L204.13,293.92 L203.49,293.70 L202.83,293.53 L202.15,293.43 L201.47,293.40 L193.24,293.40 L192.39,293.36 L191.71,293.26 L191.04,293.09 L190.40,292.86 L189.78,292.57 L189.19,292.22 L188.64,291.82 L188.13,291.36 L187.66,290.85 L187.25,290.31 L186.90,289.72 L186.60,289.10 L186.36,288.46 L186.19,287.80 L186.08,287.12 L186.04,286.43 L186.07,285.75 L186.16,285.07 L186.32,284.40 L186.54,283.76 L186.82,283.13 L187.17,282.54 L187.67,281.84 L275.19,171.80 L275.76,171.16 L276.26,170.69 L276.81,170.27 L277.39,169.90 L278.01,169.60 L278.66,169.36 L279.32,169.18 L280.00,169.07 L280.69,169.02 L281.37,169.04 L282.06,169.13 L282.73,169.29 L283.38,169.51 L284.01,169.79 L284.60,170.13 L285.16,170.53 L285.68,170.98 L286.16,171.48 L286.58,172.03 L286.94,172.61 L287.25,173.23 L287.49,173.87 L287.68,174.54 L287.79,175.21 L287.84,175.90 L287.82,176.59 L287.71,177.44 L278.81,227.94 L278.72,228.61 L278.70,229.30 L278.75,229.98 L278.86,230.65 L279.04,231.31 L279.28,231.95 L279.58,232.56 L279.94,233.14 L280.35,233.69 L280.81,234.19 L281.32,234.64 L281.87,235.04 L282.46,235.39 L283.08,235.68 L283.72,235.90 L284.38,236.07 L285.06,236.17 L285.74,236.20 L315.44,236.20 L316.15,236.17 L316.84,236.06 L317.52,235.89 L318.18,235.65 L318.81,235.34 L319.41,234.98 L319.97,234.55 L320.48,234.08 L320.95,233.55 L321.36,232.98 L321.71,232.37 L322.00,231.73 L322.22,231.07 L322.38,230.38 L342.39,116.86 L342.48,116.19 L342.50,115.50 L342.45,114.82 L342.34,114.15 L342.16,113.49 L341.93,112.85 L341.62,112.24 L341.27,111.66 L340.85,111.11 L340.39,110.61 L339.88,110.16 L339.33,109.76 L338.74,109.41 L338.12,109.12 L337.48,108.90 L336.82,108.73 L336.14,108.63 L335.46,108.60 L290.05,108.60 L289.34,108.64 L288.65,108.74 L287.97,108.91 L287.31,109.15 L286.68,109.46 L286.08,109.83 L285.52,110.25 L285.00,110.73 L284.54,111.26 L140.78,292.00 L140.37,292.57 L140.02,293.18 L139.73,293.81 L139.51,294.48 L139.36,295.16 Z" Brush="#16264A"/>
+                <GeometryDrawing Geometry="F1 M216.96,329.14 L216.88,329.81 L216.86,330.50 L216.90,331.18 L217.02,331.85 L217.19,332.51 L217.43,333.15 L217.73,333.76 L218.09,334.34 L218.50,334.89 L218.97,335.39 L219.48,335.84 L220.03,336.24 L220.62,336.59 L221.23,336.88 L221.88,337.10 L222.54,337.27 L223.22,337.37 L223.90,337.40 L250.95,337.40 L251.80,337.44 L252.47,337.54 L253.13,337.70 L253.78,337.93 L254.39,338.22 L254.98,338.57 L255.53,338.97 L256.04,339.42 L256.50,339.92 L256.92,340.46 L257.27,341.04 L257.57,341.65 L257.81,342.29 L257.99,342.95 L258.10,343.62 L258.15,344.30 L258.13,344.98 L258.02,345.83 L253.21,373.14 L253.12,373.81 L253.10,374.50 L253.15,375.18 L253.26,375.85 L253.44,376.51 L253.67,377.15 L253.98,377.76 L254.33,378.34 L254.75,378.89 L255.21,379.39 L255.72,379.84 L256.27,380.24 L256.86,380.59 L257.48,380.88 L258.12,381.10 L258.78,381.27 L259.46,381.37 L260.14,381.40 L289.84,381.40 L290.54,381.37 L291.24,381.26 L291.92,381.09 L292.58,380.85 L293.21,380.54 L293.81,380.18 L294.37,379.75 L294.88,379.28 L295.35,378.75 L295.76,378.18 L296.11,377.57 L296.40,376.93 L296.62,376.27 L296.77,375.58 L302.45,343.39 L302.65,342.54 L302.87,341.87 L303.16,341.23 L303.51,340.63 L303.92,340.06 L304.38,339.53 L304.90,339.05 L305.45,338.63 L306.05,338.27 L306.68,337.96 L307.34,337.72 L308.02,337.55 L308.71,337.44 L309.59,337.40 L341.60,337.40 L342.30,337.37 L343.00,337.26 L343.68,337.09 L344.33,336.85 L344.97,336.54 L345.57,336.18 L346.13,335.75 L346.64,335.28 L347.10,334.75 L347.51,334.18 L347.86,333.57 L348.15,332.93 L348.38,332.27 L348.53,331.58 L353.81,301.66 L353.89,300.99 L353.91,300.30 L353.87,299.62 L353.76,298.95 L353.58,298.29 L353.34,297.65 L353.04,297.04 L352.68,296.46 L352.27,295.91 L351.81,295.41 L351.30,294.96 L350.74,294.56 L350.16,294.21 L349.54,293.92 L348.89,293.70 L348.23,293.53 L347.56,293.43 L346.88,293.40 L319.83,293.40 L318.97,293.36 L318.30,293.26 L317.64,293.10 L317.00,292.87 L316.38,292.58 L315.79,292.23 L315.24,291.83 L314.73,291.38 L314.27,290.88 L313.86,290.34 L313.50,289.76 L313.20,289.15 L312.96,288.51 L312.78,287.85 L312.67,287.18 L312.63,286.50 L312.65,285.82 L312.75,284.97 L317.57,257.66 L317.65,256.99 L317.67,256.30 L317.63,255.62 L317.51,254.95 L317.34,254.29 L317.10,253.65 L316.80,253.04 L316.44,252.46 L316.03,251.91 L315.56,251.41 L315.05,250.96 L314.50,250.56 L313.92,250.21 L313.30,249.92 L312.65,249.70 L311.99,249.53 L311.32,249.43 L310.63,249.40 L280.93,249.40 L280.23,249.43 L279.54,249.54 L278.86,249.71 L278.20,249.95 L277.56,250.26 L276.97,250.62 L276.41,251.05 L275.89,251.52 L275.43,252.05 L275.02,252.62 L274.67,253.23 L274.38,253.87 L274.15,254.53 L274.00,255.22 L268.32,287.41 L268.13,288.26 L267.90,288.93 L267.62,289.57 L267.26,290.17 L266.86,290.74 L266.39,291.27 L265.88,291.75 L265.32,292.17 L264.72,292.53 L264.09,292.84 L263.43,293.08 L262.75,293.25 L262.06,293.36 L261.18,293.40 L229.17,293.40 L228.47,293.43 L227.78,293.54 L227.10,293.71 L226.44,293.95 L225.81,294.26 L225.21,294.62 L224.65,295.05 L224.13,295.52 L223.67,296.05 L223.26,296.62 L222.91,297.23 L222.62,297.87 L222.40,298.53 L222.24,299.22 Z">
+                    <GeometryDrawing.Brush>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Offset="0" Color="#4D95FF"/>
+                            <GradientStop Offset="1" Color="#1C5FE0"/>
+                        </LinearGradientBrush>
+                    </GeometryDrawing.Brush>
+                </GeometryDrawing>
             </DrawingGroup>
         </DrawingImage.Drawing>
     </DrawingImage>
