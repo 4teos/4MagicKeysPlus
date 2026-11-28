@@ -83,25 +83,32 @@ public class AgentStringsTests {
 
     [Fact]
     public void ALanguageWithoutTranslation_FallsBackToEnglish() {
-        using (new LanguageScope("de")) {
+        using (new LanguageScope("ja")) {
             Assert.Equal("Click to close", Strings.NoticeDismissHint);
         }
     }
 
-    [Fact]
-    public void EveryString_IsTranslatedToRussian() {
+    [Theory]
+    [InlineData("de")]
+    [InlineData("es")]
+    [InlineData("fr")]
+    [InlineData("it")]
+    [InlineData("ru")]
+    [InlineData("sr")]
+    [InlineData("uk")]
+    public void EveryString_IsTranslated(string cultureName) {
         foreach (PropertyInfo property in AllStrings) {
             string english;
-            string russian;
+            string translated;
             using (new LanguageScope("en")) {
                 english = Read(property);
             }
-            using (new LanguageScope("ru")) {
-                russian = Read(property);
+            using (new LanguageScope(cultureName)) {
+                translated = Read(property);
             }
 
             Assert.NotEqual(property.Name, english);
-            Assert.NotEqual(english, russian);
+            Assert.NotEqual(english, translated);
         }
     }
 }

@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavKeys" xml:space="preserve">
+    <value>Tasti</value>
+  </data>
+  <data name="NavQuickLaunch" xml:space="preserve">
+    <value>Avvio rapido</value>
+  </data>
+  <data name="NavSettings" xml:space="preserve">
+    <value>Impostazioni</value>
+  </data>
+  <data name="DeviceNotDetected" xml:space="preserve">
+    <value>Nessun dispositivo rilevato</value>
+  </data>
+  <data name="ConnectionUsb" xml:space="preserve">
+    <value>USB</value>
+  </data>
+  <data name="ConnectionBluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="BatteryCharging" xml:space="preserve">
+    <value>in carica</value>
+  </data>
+  <data name="FnLockEnabled" xml:space="preserve">
+    <value>Attivato</value>
+  </data>
+  <data name="FnLockDisabled" xml:space="preserve">
+    <value>Disattivato</value>
+  </data>
+  <data name="StatusBatteryLabel" xml:space="preserve">
+    <value>Carica della batteria</value>
+  </data>
+  <data name="StatusConnectionLabel" xml:space="preserve">
+    <value>Connessione</value>
+  </data>
+  <data name="StatusFnLockLabel" xml:space="preserve">
+    <value>Fn Lock</value>
+  </data>
+  <data name="KeysModelLabel" xml:space="preserve">
+    <value>Modello di tastiera:</value>
+  </data>
+  <data name="KeysModel_A1644" xml:space="preserve">
+    <value>Magic Keyboard (senza tastierino numerico, A1644)</value>
+  </data>
+  <data name="KeysModel_A1843" xml:space="preserve">
+    <value>Magic Keyboard con tastierino numerico (A1843)</value>
+  </data>
+  <data name="KeysModel_A2449" xml:space="preserve">
+    <value>Magic Keyboard con Touch ID (A2449)</value>
+  </data>
+  <data name="KeysModel_A2450" xml:space="preserve">
+    <value>Magic Keyboard con tasto Lock (A2450)</value>
+  </data>
+  <data name="KeysModel_A2520" xml:space="preserve">
+    <value>Magic Keyboard con Touch ID e tastierino numerico (A2520)</value>
+  </data>
+  <data name="KeysModel_A3118" xml:space="preserve">
+    <value>Magic Keyboard con Touch ID (A3118)</value>
+  </data>
+  <data name="KeysModel_A3119" xml:space="preserve">
+    <value>Magic Keyboard con Touch ID e tastierino numerico (A3119)</value>
+  </data>
+  <data name="KeysModel_A3203" xml:space="preserve">
+    <value>Magic Keyboard con tasto Lock (A3203)</value>
+  </data>
+  <data name="KeyActionSetMapping" xml:space="preserve">
+    <value>Imposta assegnazione</value>
+  </data>
+  <data name="KeyActionRemoveMapping" xml:space="preserve">
+    <value>Rimuovi assegnazione</value>
+  </data>
+  <data name="KeyActionCancel" xml:space="preserve">
+    <value>Annulla</value>
+  </data>
+  <data name="KeyOptionWithFn" xml:space="preserve">
+    <value>Solo con Fn</value>
+  </data>
+  <data name="KeyOptionFollowFnLock" xml:space="preserve">
+    <value>Segui Fn Lock</value>
+  </data>
+  <data name="KeyOptionFollowFnLockHint" xml:space="preserve">
+    <value>Quando Fn Lock è disattivato, l'assegnazione funziona senza Fn</value>
+  </data>
+  <data name="KeyNotRemapped" xml:space="preserve">
+    <value>Non riassegnato</value>
+  </data>
+  <data name="KeyCannotRemap" xml:space="preserve">
+    <value>Questo tasto non può essere riassegnato</value>
+  </data>
+  <data name="KeyPickPrompt" xml:space="preserve">
+    <value>Scegli il tasto da assegnare</value>
+  </data>
+  <data name="KeyRuleWithFn" xml:space="preserve">
+    <value>Con Fn</value>
+  </data>
+  <data name="KeyRuleFollowsFnLock" xml:space="preserve">
+    <value>segue Fn Lock</value>
+  </data>
+  <data name="ApplyApplied" xml:space="preserve">
+    <value>Applicato</value>
+  </data>
+  <data name="ApplyIgnored" xml:space="preserve">
+    <value>Salvato, ma il driver ha ignorato delle regole: {0}</value>
+  </data>
+  <data name="ApplySavedNotApplied" xml:space="preserve">
+    <value>Salvato. Il driver applicherà le regole quando la tastiera sarà collegata.</value>
+  </data>
+  <data name="ApplyDriverError" xml:space="preserve">
+    <value>Salvato, ma il driver non è raggiungibile: {0}</value>
+  </data>
+  <data name="ApplySaveFailed" xml:space="preserve">
+    <value>Impossibile salvare: {0}</value>
+  </data>
+  <data name="HotkeyAgentNotRunning" xml:space="preserve">
+    <value>L'agente non è in esecuzione, quindi le scorciatoie non funzionano.</value>
+  </data>
+  <data name="HotkeyNotRegistered" xml:space="preserve">
+    <value>Scorciatoie che non è stato possibile registrare: {0}</value>
+  </data>
+  <data name="HotkeyAlreadyAssigned" xml:space="preserve">
+    <value>Già assegnata: {0}</value>
+  </data>
+  <data name="HotkeyDeleted" xml:space="preserve">
+    <value>Eliminata: {0}</value>
+  </data>
+  <data name="HotkeyUndo" xml:space="preserve">
+    <value>Annulla</value>
+  </data>
+  <data name="HotkeyAdd" xml:space="preserve">
+    <value>Aggiungi scorciatoia</value>
+  </data>
+  <data name="HotkeyAddFirst" xml:space="preserve">
+    <value>Assegna la prima scorciatoia</value>
+  </data>
+  <data name="HotkeyCapturePrompt" xml:space="preserve">
+    <value>Premi una combinazione...</value>
+  </data>
+  <data name="HotkeyNotSet" xml:space="preserve">
+    <value>Non impostata</value>
+  </data>
+  <data name="HotkeyBrowse" xml:space="preserve">
+    <value>Sfoglia...</value>
+  </data>
+  <data name="HotkeyBrowseFilter" xml:space="preserve">
+    <value>Programmi e collegamenti|*.exe;*.lnk;*.bat;*.cmd|Tutti i file|*.*</value>
+  </data>
+  <data name="HotkeyStartAgent" xml:space="preserve">
+    <value>Avvia</value>
+  </data>
+  <data name="HotkeyAgentNotFound" xml:space="preserve">
+    <value>Agente non trovato: {0}</value>
+  </data>
+  <data name="HotkeyEdit" xml:space="preserve">
+    <value>Modifica</value>
+  </data>
+  <data name="HotkeyDone" xml:space="preserve">
+    <value>Fatto</value>
+  </data>
+  <data name="HotkeyDelete" xml:space="preserve">
+    <value>Elimina</value>
+  </data>
+  <data name="FnLockToggleLabel" xml:space="preserve">
+    <value>Fn Lock</value>
+  </data>
+  <data name="FnLockToggleHint" xml:space="preserve">
+    <value>Con Fn Lock i tasti che lo seguono funzionano come se il tasto Fn fosse tenuto premuto.</value>
+  </data>
+  <data name="ResetDefaultsLabel" xml:space="preserve">
+    <value>Ripristina le impostazioni predefinite</value>
+  </data>
+  <data name="ResetDefaultsUnavailable" xml:space="preserve">
+    <value>Non ci sono impostazioni predefinite per questo modello.</value>
+  </data>
+  <data name="ResetDefaultsPrompt" xml:space="preserve">
+    <value>Ripristinare le impostazioni predefinite dei tasti di questa tastiera?</value>
+  </data>
+  <data name="DialogYes" xml:space="preserve">
+    <value>Sì</value>
+  </data>
+  <data name="DialogNo" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="OptionsAppearance" xml:space="preserve">
+    <value>Aspetto</value>
+  </data>
+  <data name="OptionsTheme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="OptionsThemeSystem" xml:space="preserve">
+    <value>Sistema</value>
+  </data>
+  <data name="OptionsThemeDark" xml:space="preserve">
+    <value>Scuro</value>
+  </data>
+  <data name="OptionsThemeLight" xml:space="preserve">
+    <value>Chiaro</value>
+  </data>
+  <data name="OptionsLanguage" xml:space="preserve">
+    <value>Lingua</value>
+  </data>
+  <data name="OptionsLanguageSystem" xml:space="preserve">
+    <value>Come in Windows</value>
+  </data>
+  <data name="OptionsLanguageRestart" xml:space="preserve">
+    <value>Riavvia l'app per cambiare lingua.</value>
+  </data>
+  <data name="OptionsRestart" xml:space="preserve">
+    <value>Riavvia</value>
+  </data>
+  <data name="OptionsRestartFailed" xml:space="preserve">
+    <value>Impossibile riavviare l'app: {0}</value>
+  </data>
+  <data name="OptionsSaveFailed" xml:space="preserve">
+    <value>Impossibile salvare l'impostazione: {0}</value>
+  </data>
+  <data name="OptionsAgent" xml:space="preserve">
+    <value>Agente</value>
+  </data>
+  <data name="OptionsAgentStatus" xml:space="preserve">
+    <value>Stato</value>
+  </data>
+  <data name="OptionsAgentHint" xml:space="preserve">
+    <value>L'agente esegue le scorciatoie di avvio rapido e mostra l'avviso di batteria scarica.</value>
+  </data>
+  <data name="OptionsAgentRunning" xml:space="preserve">
+    <value>In esecuzione</value>
+  </data>
+  <data name="OptionsAgentStopped" xml:space="preserve">
+    <value>Non in esecuzione</value>
+  </data>
+  <data name="OptionsAgentStarting" xml:space="preserve">
+    <value>Avvio in corso…</value>
+  </data>
+  <data name="OptionsAgentNoAnswer" xml:space="preserve">
+    <value>L'agente è stato avviato ma non risponde.</value>
+  </data>
+  <data name="OptionsAutostart" xml:space="preserve">
+    <value>Avvia con Windows</value>
+  </data>
+  <data name="OptionsAutostartHint" xml:space="preserve">
+    <value>Avvia l'agente all'accesso.</value>
+  </data>
+  <data name="OptionsAutostartFailed" xml:space="preserve">
+    <value>Impossibile modificare l'avvio automatico: {0}</value>
+  </data>
+  <data name="OptionsSystem" xml:space="preserve">
+    <value>Driver e tastiera</value>
+  </data>
+  <data name="OptionsDriver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="OptionsDriverActive" xml:space="preserve">
+    <value>Installato e attivo</value>
+  </data>
+  <data name="OptionsDriverIdle" xml:space="preserve">
+    <value>Installato, in attesa di una tastiera</value>
+  </data>
+  <data name="OptionsDriverMissing" xml:space="preserve">
+    <value>Non installato</value>
+  </data>
+  <data name="OptionsKeyboard" xml:space="preserve">
+    <value>Tastiera</value>
+  </data>
+  <data name="OptionsAppVersion" xml:space="preserve">
+    <value>Versione dell'app: {0}</value>
+  </data>
+  <data name="OptionsDriverVersion" xml:space="preserve">
+    <value>Versione del driver: {0}</value>
+  </data>
+  <data name="KeyboardNotConnected" xml:space="preserve">
+    <value>Non collegata</value>
+  </data>
+  <data name="LinkPromptOne" xml:space="preserve">
+    <value>{0} è collegata tramite {1}. È la stessa tastiera di «{2}»?</value>
+  </data>
+  <data name="LinkPromptSeveral" xml:space="preserve">
+    <value>{0} è collegata tramite {1}. È una delle tastiere che usi già?</value>
+  </data>
+  <data name="LinkPromptYes" xml:space="preserve">
+    <value>Sì, è lei</value>
+  </data>
+  <data name="LinkPromptNo" xml:space="preserve">
+    <value>No, è un'altra</value>
+  </data>
+  <data name="KeysNoKeyboard" xml:space="preserve">
+    <value>Nessuna tastiera collegata. Collegane una per configurarla.</value>
+  </data>
+  <data name="KeysNoDriver" xml:space="preserve">
+    <value>Il driver della tastiera 4MagicKeys+ non è installato</value>
+  </data>
+  <data name="OptionsOpenForNewKeyboard" xml:space="preserve">
+    <value>Apri l'app per una nuova tastiera</value>
+  </data>
+  <data name="OptionsOpenForNewKeyboardHint" xml:space="preserve">
+    <value>Quando viene collegata una tastiera senza impostazioni, l'agente apre questa app per configurarla o collegarla a una tastiera che usi già. Prima Windows chiede l'autorizzazione.</value>
+  </data>
+</root>

@@ -1,4 +1,6 @@
+using System.Collections;
 using System.Globalization;
+using System.Resources;
 using _4MagicKeysPlus.Properties;
 using _4MagicKeysPlus.Services;
 
@@ -62,19 +64,41 @@ public sealed class LanguagesTests : IDisposable {
     }
 
     [Fact]
-    public void TheLanguagesOfTheApp_AreEnglishAndRussian() {
+    public void TheLanguagesOfTheApp_AreAllItsTranslations() {
         IReadOnlyList<LanguageOption> languages = Languages.Available(AppContext.BaseDirectory);
 
-        Assert.Equal(["en", "ru"], languages.Select(language => language.CultureName));
+        Assert.Equal(["en", "de", "es", "fr", "it", "ru", "sr", "uk"], languages.Select(language => language.CultureName));
+    }
+
+    [Theory]
+    [InlineData("de")]
+    [InlineData("es")]
+    [InlineData("fr")]
+    [InlineData("it")]
+    [InlineData("ru")]
+    [InlineData("sr")]
+    [InlineData("uk")]
+    public void EveryTranslation_HasEveryString(string cultureName) {
+        ResourceManager resources = new("_4MagicKeysPlus.Properties.Strings", typeof(Strings).Assembly);
+        ResourceSet english = resources.GetResourceSet(CultureInfo.InvariantCulture, createIfNotExists: true, tryParents: false)!;
+        ResourceSet translation = resources.GetResourceSet(CultureInfo.GetCultureInfo(cultureName), createIfNotExists: true, tryParents: false)!;
+
+        string[] missing = [.. english.Cast<DictionaryEntry>().Select(entry => (string)entry.Key).Where(key => string.IsNullOrEmpty(translation.GetString(key)))];
+
+        Assert.Empty(missing);
     }
 
     // The resources are the languages themselves, and a Windows in a regional variant finds its language.
+    // Serbian is written in Latin, also for a Windows in Cyrillic.
     [Theory]
     [InlineData("ru", "Настройки")]
     [InlineData("ru-RU", "Настройки")]
     [InlineData("ru-UA", "Настройки")]
     [InlineData("en-GB", "Settings")]
-    [InlineData("de-DE", "Settings")]
+    [InlineData("de-AT", "Einstellungen")]
+    [InlineData("sr-Cyrl-RS", "Podešavanja")]
+    [InlineData("sr-Latn-RS", "Podešavanja")]
+    [InlineData("ja-JP", "Settings")]
     public void TheStrings_FollowTheLanguageOfAnyCultureOfIt(string culture, string expected) {
         CultureInfo original = CultureInfo.CurrentUICulture;
         try {

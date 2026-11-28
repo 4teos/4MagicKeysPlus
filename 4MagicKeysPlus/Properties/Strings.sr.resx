@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NavKeys" xml:space="preserve">
+    <value>Tasteri</value>
+  </data>
+  <data name="NavQuickLaunch" xml:space="preserve">
+    <value>Brzo pokretanje</value>
+  </data>
+  <data name="NavSettings" xml:space="preserve">
+    <value>Podešavanja</value>
+  </data>
+  <data name="DeviceNotDetected" xml:space="preserve">
+    <value>Uređaj nije pronađen</value>
+  </data>
+  <data name="ConnectionUsb" xml:space="preserve">
+    <value>USB</value>
+  </data>
+  <data name="ConnectionBluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="BatteryCharging" xml:space="preserve">
+    <value>puni se</value>
+  </data>
+  <data name="FnLockEnabled" xml:space="preserve">
+    <value>Uključeno</value>
+  </data>
+  <data name="FnLockDisabled" xml:space="preserve">
+    <value>Isključeno</value>
+  </data>
+  <data name="StatusBatteryLabel" xml:space="preserve">
+    <value>Napunjenost baterije</value>
+  </data>
+  <data name="StatusConnectionLabel" xml:space="preserve">
+    <value>Veza</value>
+  </data>
+  <data name="StatusFnLockLabel" xml:space="preserve">
+    <value>Fn Lock</value>
+  </data>
+  <data name="KeysModelLabel" xml:space="preserve">
+    <value>Model tastature:</value>
+  </data>
+  <data name="KeysModel_A1644" xml:space="preserve">
+    <value>Magic Keyboard (bez numeričkog dela, A1644)</value>
+  </data>
+  <data name="KeysModel_A1843" xml:space="preserve">
+    <value>Magic Keyboard sa numeričkim delom (A1843)</value>
+  </data>
+  <data name="KeysModel_A2449" xml:space="preserve">
+    <value>Magic Keyboard sa Touch ID (A2449)</value>
+  </data>
+  <data name="KeysModel_A2450" xml:space="preserve">
+    <value>Magic Keyboard sa tasterom Lock (A2450)</value>
+  </data>
+  <data name="KeysModel_A2520" xml:space="preserve">
+    <value>Magic Keyboard sa Touch ID i numeričkim delom (A2520)</value>
+  </data>
+  <data name="KeysModel_A3118" xml:space="preserve">
+    <value>Magic Keyboard sa Touch ID (A3118)</value>
+  </data>
+  <data name="KeysModel_A3119" xml:space="preserve">
+    <value>Magic Keyboard sa Touch ID i numeričkim delom (A3119)</value>
+  </data>
+  <data name="KeysModel_A3203" xml:space="preserve">
+    <value>Magic Keyboard sa tasterom Lock (A3203)</value>
+  </data>
+  <data name="KeyActionSetMapping" xml:space="preserve">
+    <value>Postavi mapiranje</value>
+  </data>
+  <data name="KeyActionRemoveMapping" xml:space="preserve">
+    <value>Ukloni mapiranje</value>
+  </data>
+  <data name="KeyActionCancel" xml:space="preserve">
+    <value>Otkaži</value>
+  </data>
+  <data name="KeyOptionWithFn" xml:space="preserve">
+    <value>Samo sa Fn</value>
+  </data>
+  <data name="KeyOptionFollowFnLock" xml:space="preserve">
+    <value>Prati Fn Lock</value>
+  </data>
+  <data name="KeyOptionFollowFnLockHint" xml:space="preserve">
+    <value>Kada je Fn Lock isključen, mapiranje radi bez Fn</value>
+  </data>
+  <data name="KeyNotRemapped" xml:space="preserve">
+    <value>Nije dodeljeno</value>
+  </data>
+  <data name="KeyCannotRemap" xml:space="preserve">
+    <value>Ovaj taster nije moguće premapirati</value>
+  </data>
+  <data name="KeyPickPrompt" xml:space="preserve">
+    <value>Izaberite taster koji se dodeljuje</value>
+  </data>
+  <data name="KeyRuleWithFn" xml:space="preserve">
+    <value>Sa Fn</value>
+  </data>
+  <data name="KeyRuleFollowsFnLock" xml:space="preserve">
+    <value>prati Fn Lock</value>
+  </data>
+  <data name="ApplyApplied" xml:space="preserve">
+    <value>Primenjeno</value>
+  </data>
+  <data name="ApplyIgnored" xml:space="preserve">
+    <value>Sačuvano, ali je drajver zanemario pravila: {0}</value>
+  </data>
+  <data name="ApplySavedNotApplied" xml:space="preserve">
+    <value>Sačuvano. Drajver će primeniti pravila kada se tastatura poveže.</value>
+  </data>
+  <data name="ApplyDriverError" xml:space="preserve">
+    <value>Sačuvano, ali drajver nije dostupan: {0}</value>
+  </data>
+  <data name="ApplySaveFailed" xml:space="preserve">
+    <value>Čuvanje nije uspelo: {0}</value>
+  </data>
+  <data name="HotkeyAgentNotRunning" xml:space="preserve">
+    <value>Agent nije pokrenut, pa prečice ne rade.</value>
+  </data>
+  <data name="HotkeyNotRegistered" xml:space="preserve">
+    <value>Prečice koje nije bilo moguće registrovati: {0}</value>
+  </data>
+  <data name="HotkeyAlreadyAssigned" xml:space="preserve">
+    <value>Već dodeljeno: {0}</value>
+  </data>
+  <data name="HotkeyDeleted" xml:space="preserve">
+    <value>Obrisano: {0}</value>
+  </data>
+  <data name="HotkeyUndo" xml:space="preserve">
+    <value>Opozovi</value>
+  </data>
+  <data name="HotkeyAdd" xml:space="preserve">
+    <value>Dodaj prečicu</value>
+  </data>
+  <data name="HotkeyAddFirst" xml:space="preserve">
+    <value>Dodeli prvu prečicu</value>
+  </data>
+  <data name="HotkeyCapturePrompt" xml:space="preserve">
+    <value>Pritisnite kombinaciju...</value>
+  </data>
+  <data name="HotkeyNotSet" xml:space="preserve">
+    <value>Nije podešeno</value>
+  </data>
+  <data name="HotkeyBrowse" xml:space="preserve">
+    <value>Pregledaj...</value>
+  </data>
+  <data name="HotkeyBrowseFilter" xml:space="preserve">
+    <value>Programi i prečice|*.exe;*.lnk;*.bat;*.cmd|Sve datoteke|*.*</value>
+  </data>
+  <data name="HotkeyStartAgent" xml:space="preserve">
+    <value>Pokreni</value>
+  </data>
+  <data name="HotkeyAgentNotFound" xml:space="preserve">
+    <value>Datoteka agenta nije pronađena: {0}</value>
+  </data>
+  <data name="HotkeyEdit" xml:space="preserve">
+    <value>Izmeni</value>
+  </data>
+  <data name="HotkeyDone" xml:space="preserve">
+    <value>Gotovo</value>
+  </data>
+  <data name="HotkeyDelete" xml:space="preserve">
+    <value>Obriši</value>
+  </data>
+  <data name="FnLockToggleLabel" xml:space="preserve">
+    <value>Fn Lock</value>
+  </data>
+  <data name="FnLockToggleHint" xml:space="preserve">
+    <value>Uz Fn Lock tasteri koji ga prate rade kao da je taster Fn pritisnut.</value>
+  </data>
+  <data name="ResetDefaultsLabel" xml:space="preserve">
+    <value>Vrati podrazumevana podešavanja</value>
+  </data>
+  <data name="ResetDefaultsUnavailable" xml:space="preserve">
+    <value>Za ovaj model nema podrazumevanih podešavanja.</value>
+  </data>
+  <data name="ResetDefaultsPrompt" xml:space="preserve">
+    <value>Vratiti podrazumevana podešavanja tastera ove tastature?</value>
+  </data>
+  <data name="DialogYes" xml:space="preserve">
+    <value>Da</value>
+  </data>
+  <data name="DialogNo" xml:space="preserve">
+    <value>Ne</value>
+  </data>
+  <data name="OptionsAppearance" xml:space="preserve">
+    <value>Izgled</value>
+  </data>
+  <data name="OptionsTheme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="OptionsThemeSystem" xml:space="preserve">
+    <value>Sistemska</value>
+  </data>
+  <data name="OptionsThemeDark" xml:space="preserve">
+    <value>Tamna</value>
+  </data>
+  <data name="OptionsThemeLight" xml:space="preserve">
+    <value>Svetla</value>
+  </data>
+  <data name="OptionsLanguage" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
+  <data name="OptionsLanguageSystem" xml:space="preserve">
+    <value>Kao u Windows-u</value>
+  </data>
+  <data name="OptionsLanguageRestart" xml:space="preserve">
+    <value>Ponovo pokrenite aplikaciju da biste promenili jezik.</value>
+  </data>
+  <data name="OptionsRestart" xml:space="preserve">
+    <value>Ponovo pokreni</value>
+  </data>
+  <data name="OptionsRestartFailed" xml:space="preserve">
+    <value>Ponovno pokretanje aplikacije nije uspelo: {0}</value>
+  </data>
+  <data name="OptionsSaveFailed" xml:space="preserve">
+    <value>Čuvanje podešavanja nije uspelo: {0}</value>
+  </data>
+  <data name="OptionsAgent" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="OptionsAgentStatus" xml:space="preserve">
+    <value>Stanje</value>
+  </data>
+  <data name="OptionsAgentHint" xml:space="preserve">
+    <value>Agent pokreće programe prečicama i prikazuje obaveštenje o slaboj bateriji.</value>
+  </data>
+  <data name="OptionsAgentRunning" xml:space="preserve">
+    <value>Radi</value>
+  </data>
+  <data name="OptionsAgentStopped" xml:space="preserve">
+    <value>Nije pokrenut</value>
+  </data>
+  <data name="OptionsAgentStarting" xml:space="preserve">
+    <value>Pokreće se…</value>
+  </data>
+  <data name="OptionsAgentNoAnswer" xml:space="preserve">
+    <value>Agent je pokrenut, ali ne odgovara.</value>
+  </data>
+  <data name="OptionsAutostart" xml:space="preserve">
+    <value>Pokreni sa Windows-om</value>
+  </data>
+  <data name="OptionsAutostartHint" xml:space="preserve">
+    <value>Pokreće agenta pri prijavljivanju.</value>
+  </data>
+  <data name="OptionsAutostartFailed" xml:space="preserve">
+    <value>Promena automatskog pokretanja nije uspela: {0}</value>
+  </data>
+  <data name="OptionsSystem" xml:space="preserve">
+    <value>Drajver i tastatura</value>
+  </data>
+  <data name="OptionsDriver" xml:space="preserve">
+    <value>Drajver</value>
+  </data>
+  <data name="OptionsDriverActive" xml:space="preserve">
+    <value>Instaliran i radi</value>
+  </data>
+  <data name="OptionsDriverIdle" xml:space="preserve">
+    <value>Instaliran, čeka tastaturu</value>
+  </data>
+  <data name="OptionsDriverMissing" xml:space="preserve">
+    <value>Nije instaliran</value>
+  </data>
+  <data name="OptionsKeyboard" xml:space="preserve">
+    <value>Tastatura</value>
+  </data>
+  <data name="OptionsAppVersion" xml:space="preserve">
+    <value>Verzija aplikacije: {0}</value>
+  </data>
+  <data name="OptionsDriverVersion" xml:space="preserve">
+    <value>Verzija drajvera: {0}</value>
+  </data>
+  <data name="KeyboardNotConnected" xml:space="preserve">
+    <value>Nije povezana</value>
+  </data>
+  <data name="LinkPromptOne" xml:space="preserve">
+    <value>Tastatura {0} je povezana preko {1}. Da li je to ista tastatura kao „{2}”?</value>
+  </data>
+  <data name="LinkPromptSeveral" xml:space="preserve">
+    <value>Tastatura {0} je povezana preko {1}. Da li je to jedna od tastatura koje već koristite?</value>
+  </data>
+  <data name="LinkPromptYes" xml:space="preserve">
+    <value>Da, to je ta</value>
+  </data>
+  <data name="LinkPromptNo" xml:space="preserve">
+    <value>Ne, druga je</value>
+  </data>
+  <data name="KeysNoKeyboard" xml:space="preserve">
+    <value>Tastatura nije povezana. Povežite je da biste je podesili.</value>
+  </data>
+  <data name="KeysNoDriver" xml:space="preserve">
+    <value>Drajver tastature 4MagicKeys+ nije instaliran</value>
+  </data>
+  <data name="OptionsOpenForNewKeyboard" xml:space="preserve">
+    <value>Otvori aplikaciju za novu tastaturu</value>
+  </data>
+  <data name="OptionsOpenForNewKeyboardHint" xml:space="preserve">
+    <value>Kada se poveže tastatura bez podešavanja, agent otvara ovu aplikaciju da biste je podesili ili povezali sa tastaturom koju već koristite. Windows će prvo tražiti dozvolu.</value>
+  </data>
+</root>
