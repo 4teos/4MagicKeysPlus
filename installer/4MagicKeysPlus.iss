@@ -187,7 +187,8 @@ Source: "{#PublishDir}\driver\*"; DestDir: "{app}\driver"; Flags: ignoreversion
 Source: "uninstall.ps1"; DestDir: "{app}\setup"; Flags: ignoreversion
 Source: "install.ps1"; DestDir: "{tmp}"
 Source: "..\packaging\sign.ps1"; DestDir: "{tmp}"
-Source: "..\packaging\signing-key-readme.txt"; DestDir: "{tmp}"
+; Setup asks NeedRestart right after copying the files, before ssPostInstall, so the driver goes in from the last file.
+Source: "..\packaging\signing-key-readme.txt"; DestDir: "{tmp}"; AfterInstall: InstallDriver
 
 [Icons]
 Name: "{autoprograms}\4MagicKeys+"; Filename: "{app}\4MagicKeysPlus.exe"
@@ -355,12 +356,6 @@ begin
     RestartAfterInstall := True
   else if ResultCode <> 0 then
     SuppressibleMsgBox(FmtMessage(CustomMessage('InstallFailed'), [ExpandConstant('{app}\setup\install.log')]), mbError, MB_OK, IDOK);
-end;
-
-procedure CurStepChanged(CurStep: TSetupStep);
-begin
-  if CurStep = ssPostInstall then
-    InstallDriver;
 end;
 
 function NeedRestart: Boolean;
