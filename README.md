@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/icon/logo-dark.svg">
-  <img src="assets/icon/logo.svg" alt="4MagicKeys+ logo" height="96" align="right">
+  <img src="assets/icon/logo.svg" alt="4MagicKeys+ logo" height="64" align="right">
 </picture>
 
 # 4MagicKeys+
